@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 use CityOfHelsinki\WordPress\CookieConsent\Features\Interfaces\Known_Cookie_Data;
 
-final class Humany_Dash_Session_Storage implements Known_Cookie_Data
+final class Humany_Prefix_Suffix_Session_Storage implements Known_Cookie_Data
 {
 	public function issuer(): string
 	{
@@ -19,12 +19,12 @@ final class Humany_Dash_Session_Storage implements Known_Cookie_Data
 
 	public function name(): string
 	{
-		return 'humany_-*';
+		return '*_humany_*';
 	}
 
 	public function label(): string
 	{
-		return 'humany_-*';
+		return '*_humany_*';
 	}
 
 	public function descriptionTranslations(): array
