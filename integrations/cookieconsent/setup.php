@@ -44,14 +44,14 @@ function cookie_classes_and_files(): array {
 		'Genesys_Widgets_Infocus' => 'class-genesys-widgets-infocus.php',
 		'Humany_Local_Storage' => 'class-humany-local-storage.php',
 		'Humany_Session_Storage' => 'class-humany-session-storage.php',
-		'Humany_Prefix_Suffix_Local_Storage' => 'class-humany-prefix-suffix-local-storage.php',
-		'Humany_Prefix_Suffix_Session_Storage' => 'class-humany-prefix-suffix-session-storage.php',
 		'J5XKjqJt_ACEChatState_ActiveClient' => 'class-j5xkjqjt-acechatstate-activeclient.php',
 		'J5XKjqJt_CGWebSDK_VideoClients' => 'class-j5xkjqjt-cgwebsdk-videoclients.php',
 		'J5XKjqJt_CGWebSDK_VideoShower' => 'class-j5xkjqjt-cgwebsdk-videoshower.php',
 		'J5XKjqJt_CGWebSDK_WindowGUID' => 'class-j5xkjqjt-cgwebsdk-windowguid.php',
 		'J5XKjqJt_ChatClient_MaxObjectId' => 'class-j5xkjqjt-chatclient-maxobjectid.php',
 		'J5XKjqJt_ChatEntrance' => 'class-j5xkjqjt-chatentrance.php',
+		'J5XKjqJt_OneWidget_Local_Humany' => 'class-j5xkjqjt-onewidget-local-humany.php',
+		'J5XKjqJt_OneWidget_Session_Humany' => 'class-j5xkjqjt-onewidget-session-humany.php',
 		'User' => 'class-user.php',
 	);
 }
