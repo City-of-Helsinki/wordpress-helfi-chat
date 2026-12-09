@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 use CityOfHelsinki\WordPress\CookieConsent\Features\Interfaces\Known_Cookie_Data;
 
-final class Humany_Prefix_Suffix_Session_Storage implements Known_Cookie_Data
+final class J5XKjqJt_OneWidget_Local_Humany implements Known_Cookie_Data
 {
 	public function issuer(): string
 	{
@@ -19,12 +19,12 @@ final class Humany_Prefix_Suffix_Session_Storage implements Known_Cookie_Data
 
 	public function name(): string
 	{
-		return '*_humany_*';
+		return 'J5XKjqJt_oneWidgetLocal_humany_*';
 	}
 
 	public function label(): string
 	{
-		return '*_humany_*';
+		return 'J5XKjqJt_oneWidgetLocal_humany_*';
 	}
 
 	public function descriptionTranslations(): array
@@ -47,7 +47,7 @@ final class Humany_Prefix_Suffix_Session_Storage implements Known_Cookie_Data
 
 	public function type(): string
 	{
-		return 'sessionstorage';
+		return 'localstorage';
 	}
 
 	public function category(): string
