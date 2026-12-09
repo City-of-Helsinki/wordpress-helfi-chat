@@ -14,7 +14,7 @@ final class Humany_Prefix_Suffix_Local_Storage implements Known_Cookie_Data
 {
 	public function issuer(): string
 	{
-		return 'Helsinki Chat';
+		return 'wds.ace.teliacompany.com';
 	}
 
 	public function name(): string
